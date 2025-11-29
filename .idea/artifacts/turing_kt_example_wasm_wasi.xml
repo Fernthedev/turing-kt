@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="turing-kt-example-wasm-wasi">
+    <output-path>$PROJECT_DIR$/turing-kt-example/build/libs</output-path>
+    <root id="archive" name="turing-kt-example-wasm-wasi.jar">
+      <element id="module-output" name="turing-kt-example.wasmWasiMain" />
+    </root>
+  </artifact>
+</component>
